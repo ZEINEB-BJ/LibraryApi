@@ -127,6 +127,6 @@ Swagger est disponible à : http://localhost:5022/swagger
 }
 ```
 
-👩‍💻** Auteure**
+👩‍💻**Auteure**
 Zeineb Ben Jeddou – Étudiante en Génie Logiciel
 📧 Contact : zeinebbenjeddou01@gmail.com
